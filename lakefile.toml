@@ -1,0 +1,6 @@
+name = "doubao-nobel-mxene-2d-carbide-nitride-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
